@@ -1,12 +1,10 @@
-# FraudStream — Real-Time Credit Card Fraud Detection Pipeline
+# Credit Card Fraud Detection Pipeline
 
-An end-to-end, real-time fraud detection system that simulates a live transaction stream, scores each transaction with a trained ML model, and visualizes results on a live dashboard.
-
-![Status](https://img.shields.io/badge/status-active-success)
+An end-to-end, real-time fraud detection system that simulates a live transaction stream, scores each transaction with a trained ML model, and visualizes results on a React dashboard.
 
 ## Overview
 
-FraudStream ingests simulated credit card transactions through **Apache Kafka**, scores each one in real time using a trained **XGBoost** classifier served by a **FastAPI** backend, and displays live results — transaction feed, fraud rate, and risk trends — on a **React** dashboard. The entire stack runs with a single `docker-compose up`.
+My project ingests simulated credit card transactions through **Apache Kafka**, scores each one in real time using a trained **XGBoost** classifier served by a **FastAPI** backend, and displays live results on a **React** dashboard.
 
 ## Architecture
 
@@ -118,18 +116,3 @@ fraud-detection/
 ├── docker-compose.yml
 └── README.md
 ```
-
-## Screenshots
-
-<!-- Add a screenshot of the dashboard here -->
-<!-- ![Dashboard](path/to/screenshot.png) -->
-
-## Future Improvements
-
-- Expose per-transaction SHAP explanations via the API and surface them in the dashboard
-- Add automated tests for the scoring endpoint
-- Deploy a live demo (Railway/Render + Vercel)
-
-## License
-
-MIT
